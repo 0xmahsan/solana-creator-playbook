@@ -6,6 +6,7 @@ I use this space to collect research checklists, content formats, and opportunit
 
 ## Start here
 
+- [Creator opportunity tracker](OPPORTUNITIES.md) — dated, source-linked ambassador, grant and bounty opportunities I am watching, with pay terms and deadlines
 - [My Web3 watchlist](https://github.com/0xmahsan/0xmahsan/blob/main/WATCHLIST.md)
 - [Superteam Earn](https://github.com/SuperteamDAO/earn) — bounties, grants, and project opportunities
 - [Solana Program Examples](https://github.com/solana-foundation/program-examples) — official examples for learning and content ideas
